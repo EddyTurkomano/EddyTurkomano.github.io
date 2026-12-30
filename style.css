@@ -41,3 +41,12 @@ li {
         font-size: 30px;
     }
 }
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #64748b;
+    margin-bottom: 20px;
+}
